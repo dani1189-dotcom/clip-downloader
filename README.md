@@ -118,6 +118,19 @@ From version 2.2.1 on, the app tells you when there is a new version. Click **Up
 **Does it work on a phone or a Mac?**
 No, only on Windows 10 and 11.
 
+## Send me a message
+
+**[Write a message](https://github.com/dani1189-dotcom/clip-downloader/discussions/new?category=general)**
+
+Ask a question, share an idea or tell me about a problem. You need a free GitHub account. Everyone can read the messages, so do not write private details like your phone number or password.
+
+## Support this app
+
+Clip Downloader is free. If it helps you, you can help it grow:
+
+- Click **Star** at the top of this page
+- Send this page to a friend who makes clips
+- [Tell me](https://github.com/dani1189-dotcom/clip-downloader/discussions/new?category=ideas) what would make the app better
 ## Please note
 
 Only download videos that you made or have permission to use. Clip Downloader is an independent app. It is not made by or connected with YouTube or Google.
