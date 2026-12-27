@@ -28,6 +28,72 @@ All your downloads stay in one list:
 
 *The pictures show sample videos.*
 
+## Lots of options in one simple app
+
+You only need a link and two times. Everything below is there when you want more.
+
+### For each download
+
+![The Add download window with More options open](images/more-options.png)
+
+| Option | What you can choose |
+|---|---|
+| **Make it for** | Any device, Shorts 9:16, WhatsApp, MP3 audio |
+| **Quality** | Best available, 4K, 2K, Full HD (1080p), HD (720p), 480p, 360p, or audio only (MP3) |
+| **Clips** | One or many clips, each with a start, an end and a label. You can also paste a list of times |
+| **Watch and mark** | Play the video and mark clips while you watch |
+| **Frame** | Original, or vertical: crop left, center or right, or blurred sides |
+| **Subtitles** | None, a separate .srt file, or burned into the video, in the language you choose |
+| **Save as MP4** | Works on almost every phone, TV and editor |
+| **Exact cut** | The clip starts and ends exactly where you asked |
+| **Credits** | Adds the channel name to the video |
+| **Watermark** | Adds your own text or logo |
+| **Merge clips** | Joins your clips into one video. You can keep the separate clips too |
+| **Save to** | Any folder you like |
+| **Add, start later** | Puts it in the list without starting |
+
+### Settings: Downloads
+
+![The Downloads tab in Settings](images/settings-downloads.png)
+
+- Use browser cookies from Firefox, Edge or Chrome, when YouTube asks you to sign in
+- Make clips with the processor or the graphics card (NVIDIA, Intel or AMD)
+- Open the folder when everything is finished
+- Play a sound when done
+- Open **Add download** at start-up when a YouTube link is copied
+- Check, install or update the helper programs
+
+### Settings: Credits and watermark
+
+![The Credits and watermark tab in Settings, with a sample picture](images/settings-watermark.png)
+
+- Your own credits text
+- A watermark made of text, or a logo image
+- Position: any corner, or the center
+- Size: small, medium or large
+- Opacity: 25%, 50%, 75% or 100%
+- A sample picture shows how it will look
+
+### Settings: Gemini
+
+![The Gemini tab in Settings](images/settings-gemini.png)
+
+- Your own Gemini key, stored encrypted on your PC
+
+### Settings: Appearance and data
+
+![The Appearance and data tab in Settings](images/settings-appearance.png)
+
+- Theme: the same as Windows, dark or light
+- Clear the download history
+- Look for a new version at start-up
+
+### In the main window
+
+- Search, filter and sort your downloads
+- Pause and go on with the list, or retry what failed
+- Limit the download speed: full, medium or low
+- Edit a waiting download, or download an old one again with other options
 ## How to start
 
 1. Open the [download page](https://github.com/dani1189-dotcom/clip-downloader/releases/latest) and click the file **ClipDownloader-...zip**.
@@ -55,3 +121,5 @@ No, only on Windows 10 and 11.
 ## Please note
 
 Only download videos that you made or have permission to use. Clip Downloader is an independent app. It is not made by or connected with YouTube or Google.
+
+One picture shows *Big Buck Bunny*, (c) Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
