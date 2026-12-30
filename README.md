@@ -15,6 +15,8 @@ No installer needed. See [how to start](#how-to-start) below.
 - **Cut clips:** take one or more parts from the same video, at the exact times you choose.
 - **Watch and mark:** play the video in the app and mark the start and end while you watch.
 - **Save full videos:** pick the quality you want.
+- **Save videos from a playlist or channel:** tick the ones you want.
+- **Slow or broken internet?** The app waits and goes on by itself when the connection is back.
 - **Save only the sound** as MP3.
 - **Make vertical videos** (9:16) for Shorts.
 - **Make videos for WhatsApp.**
@@ -39,6 +41,7 @@ You only need a link and two times. Everything below is there when you want more
 | Option | What you can choose |
 |---|---|
 | **Make it for** | Any device, Shorts 9:16, WhatsApp, MP3 audio |
+| **Choose videos** | With a playlist or channel link: tick the videos you want (up to 500 are shown) |
 | **Quality** | Best available, 4K, 2K, Full HD (1080p), HD (720p), 480p, 360p, or audio only (MP3) |
 | **Clips** | One or many clips, each with a start, an end and a label. You can also paste a list of times |
 | **Watch and mark** | Play the video and mark clips while you watch |
@@ -60,6 +63,7 @@ You only need a link and two times. Everything below is there when you want more
 - Make clips with the processor or the graphics card (NVIDIA, Intel or AMD)
 - Open the folder when everything is finished
 - Play a sound when done
+- Show a Windows message when done
 - Open **Add download** at start-up when a YouTube link is copied
 - Check, install or update the helper programs
 
